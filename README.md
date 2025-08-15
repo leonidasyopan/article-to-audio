@@ -59,18 +59,24 @@ This application takes any article URL and automatically:
    - ✅ **Mac**: Python might already be installed
    - ✅ **Linux**: Usually pre-installed
 
-2. **Download this project**:
+2. **Install GUI dependencies** (for graphical interface):
+   - **Ubuntu/Debian**: `sudo apt-get install python3-tk`
+   - **CentOS/RHEL**: `sudo yum install python3-tkinter`
+   - **Arch Linux**: `sudo pacman -S tk`
+   - **macOS/Windows**: Usually included with Python
+
+3. **Download this project**:
    ```bash
    git clone https://github.com/your-username/article-to-audio.git
    cd article-to-audio
    ```
 
-3. **Run the easy installer**:
+4. **Run the easy installer**:
    ```bash
    python install.py
    ```
    
-4. **Start using it**:
+5. **Start using it**:
    ```bash
    article-to-audio --gui
    ```
@@ -243,6 +249,13 @@ Edit this file to change default settings, or use command-line options.
 
 **❌ "No module named 'article_to_audio'"**
 - **Solution**: Run `pip install -e .` in the project directory
+
+**❌ "GUI not available" or tkinter errors**
+- **Ubuntu/Debian**: `sudo apt-get install python3-tk`
+- **CentOS/RHEL**: `sudo yum install tkinter` or `sudo dnf install python3-tkinter`
+- **Arch Linux**: `sudo pacman -S tk`
+- **macOS**: tkinter should be included with Python
+- **Windows**: tkinter should be included with Python
 
 **❌ "Failed to fetch article"**
 - **Solution**: Check your internet connection and try a different URL
