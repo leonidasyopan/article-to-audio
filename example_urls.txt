@@ -1,0 +1,19 @@
+# Example URLs for batch conversion
+# Remove the # at the beginning of each line to use these URLs
+
+# Technology Articles
+# https://www.thoughtworks.com/insights/blog/generative-ai/five-dimensions-of-AI-adoption
+# https://blog.google/technology/ai/bard-google-ai-search-updates/
+
+# News Articles  
+# https://www.bbc.com/news/technology
+# https://www.reuters.com/technology/
+
+# Educational Content
+# https://en.wikipedia.org/wiki/Artificial_intelligence
+# https://en.wikipedia.org/wiki/Machine_learning
+
+# Instructions:
+# 1. Remove the # from the URLs you want to convert
+# 2. Add your own URLs (one per line)
+# 3. Run: article-to-audio -f example_urls.txt

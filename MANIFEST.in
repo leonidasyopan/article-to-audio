@@ -1,0 +1,8 @@
+include README.md
+include LICENSE
+include requirements.txt
+include install.py
+recursive-include article_to_audio *.py
+recursive-include tests *.py
+global-exclude __pycache__
+global-exclude *.py[co]
