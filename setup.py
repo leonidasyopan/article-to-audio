@@ -34,6 +34,10 @@ setup(
     ],
     python_requires=">=3.8",
     install_requires=requirements,
+    extras_require={
+        "gui": [],  # tkinter is usually included with Python, but may need system packages
+        "dev": ["pytest>=7.0.0", "pytest-cov>=4.0.0", "black>=22.0.0", "flake8>=5.0.0"],
+    },
     entry_points={
         "console_scripts": [
             "article-to-audio=article_to_audio.cli:main",

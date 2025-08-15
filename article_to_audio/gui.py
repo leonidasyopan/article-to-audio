@@ -1,7 +1,17 @@
 """Graphical User Interface for the Article-to-Audio Converter."""
 
-import tkinter as tk
-from tkinter import ttk, filedialog, messagebox, scrolledtext
+try:
+    import tkinter as tk
+    from tkinter import ttk, filedialog, messagebox, scrolledtext
+    TKINTER_AVAILABLE = True
+except ImportError:
+    TKINTER_AVAILABLE = False
+    tk = None
+    ttk = None
+    filedialog = None
+    messagebox = None
+    scrolledtext = None
+
 import threading
 import queue
 import webbrowser
@@ -522,5 +532,8 @@ For more information, visit the project repository.
 
 def launch_gui():
     """Launch the GUI application."""
+    if not TKINTER_AVAILABLE:
+        raise ImportError("tkinter is not available. On Ubuntu/Debian, install with: sudo apt-get install python3-tk")
+    
     app = ArticleToAudioGUI()
     app.run()

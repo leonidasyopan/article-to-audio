@@ -264,8 +264,15 @@ def main():
             from .gui import launch_gui
             launch_gui()
             return 0
-        except ImportError:
-            print_error("❌ GUI not available. Install with: pip install article-to-audio[gui]")
+        except ImportError as e:
+            print_error("❌ GUI not available. Missing tkinter or other GUI dependencies.")
+            print_error("   On Ubuntu/Debian, try: sudo apt-get install python3-tk")
+            print_error("   On CentOS/RHEL, try: sudo yum install tkinter")
+            print_error("   On macOS, tkinter should be included with Python")
+            print_error(f"   Error details: {e}")
+            return 1
+        except Exception as e:
+            print_error(f"❌ GUI failed to start: {e}")
             return 1
     
     # Initialize converter

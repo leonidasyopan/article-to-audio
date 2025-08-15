@@ -1,4 +1,3 @@
 [console_scripts]
 article-to-audio = article_to_audio.cli:main
 article2audio = article_to_audio.cli:main
-
